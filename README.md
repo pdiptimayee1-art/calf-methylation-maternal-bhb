@@ -88,3 +88,20 @@ that maternal metabolic stress may affect regions relevant to daughters' later f
 Caveats: QTLdb entries are not independent (many come from the same studies and regions), so
 P-values are optimistic and the results are exploratory; one trait (Anti-Mullerian hormone level)
 was excluded as a name-encoding artefact.
+
+## Agreement between methods (methylKit vs bsseq)
+Strict methylKit DMCs were compared with the authors' bsseq DMRs (`scripts/05_method_concordance.R`).
+
+| Measure | Result |
+|---|---|
+| Strict DMCs inside a bsseq DMR | 206 of 3,746 (5.5 %) |
+| bsseq DMRs containing >= 1 strict DMC | 189 of 1,861 (10 %) |
+| Direction agreement | 100 % (206 pairs) |
+| Correlation of effect sizes | r = 0.96 |
+
+The overlap is small because bsseq reports smoothed multi-CpG regions while methylKit tests single CpGs,
+but where both methods detect a change they agree completely on direction and closely on size, which
+also confirms the direction inference above. The 105 genes supported by both methods include
+fatty-acid and energy metabolism genes (ETFDH, ACSM2B, SUCLA2, PFKFB3, FNIP1, STRADA), JAK-STAT
+cytokine signalling genes (JAK2, STAT3, OSMR, MPL) and calcium-signalling genes (ITPR2, STIM2, TRPC6)
+(`results/tables/DMC_in_bsseq_DMR.csv`).
