@@ -1,0 +1,3 @@
+source,term_id,term_name,p_value,term_size,intersection_size
+KEGG,KEGG:04724,Glutamatergic synapse,0.0119860350955624,75,15
+KEGG,KEGG:04730,Long-term depression,0.0162428559570204,38,10
