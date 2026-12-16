@@ -67,3 +67,24 @@ were processed with Trim Galore and Bismark against BTA19 only (`scripts/04_bism
 Coverage from this subset is too low for per-CpG statistics; it demonstrates the pipeline and QC.
 Sequencing depth also varies more than six-fold between calves (74-476 M reads), which affects
 which CpGs can be compared across animals.
+
+## QTL overlap and enrichment (CattleQTLdb, ARS-UCD1.2)
+Strict DMCs were overlapped with CattleQTLdb QTL within 50 kb (most QTLdb entries are single-SNP
+positions) and tested for enrichment with GALLO (`scripts/06_qtl_overlap.R`, `scripts/07_qtl_enrichment.R`).
+13,948 DMC-QTL pairs were found. Expected = trait QTL in database x 13,948 / 164,442.
+
+| Trait | Class | Near DMCs | Expected | Fold | FDR |
+|---|---|---|---|---|---|
+| Luteal activity | Reproduction | 355 | 110 | 3.2 | 1e-87 |
+| Milk potassium content | Milk | 132 | 48 | 2.8 | 5e-25 |
+| Residual feed intake | Production | 79 | 42 | 1.9 | 9e-07 |
+| Shear force | Meat and carcass | 403 | 247 | 1.6 | 9e-21 |
+| Milk protein percentage | Milk | 1,177 | 754 | 1.6 | 2e-52 |
+| Milk yield | Milk | 862 | 552 | 1.6 | 4e-38 |
+| Milk fat percentage | Milk | 1,339 | 930 | 1.4 | 3e-41 |
+
+The strongest enrichment was for a female fertility trait (luteal activity), consistent with the idea
+that maternal metabolic stress may affect regions relevant to daughters' later fertility.
+Caveats: QTLdb entries are not independent (many come from the same studies and regions), so
+P-values are optimistic and the results are exploratory; one trait (Anti-Mullerian hormone level)
+was excluded as a name-encoding artefact.
