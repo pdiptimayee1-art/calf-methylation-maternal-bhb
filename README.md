@@ -67,20 +67,3 @@ were processed with Trim Galore and Bismark against BTA19 only (`scripts/04_bism
 Coverage from this subset is too low for per-CpG statistics; it demonstrates the pipeline and QC.
 Sequencing depth also varies more than six-fold between calves (74-476 M reads), which affects
 which CpGs can be compared across animals.
-
-## Raw-read pipeline demo (one calf)
-To show the full WGBS workflow, 2 million read pairs from calf 2258 (high BHB, SRR14695690)
-were processed with Trim Galore and Bismark against BTA19 only (`scripts/04_bismark_demo.sh`).
-
-| QC measure | Value |
-|---|---|
-| Read pairs analysed | 1,983,649 |
-| Mapping efficiency (BTA19 only, expected ~2-3 %) | 2.6 % |
-| Duplicates removed | 3.9 % |
-| CpG methylation | 67.2 % |
-| CHG / CHH methylation (bisulfite conversion ~99.3 %) | 0.7 % / 0.7 % |
-| BTA19 CpGs covered (>= 1 read) | 79,756 |
-
-Coverage from this subset is too low for per-CpG statistics; it demonstrates the pipeline and QC.
-Sequencing depth also varies more than six-fold between calves (74-476 M reads), which affects
-which CpGs can be compared across animals.

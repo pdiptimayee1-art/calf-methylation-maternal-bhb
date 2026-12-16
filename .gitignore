@@ -7,7 +7,3 @@ data/trimmed/
 *.fq.gz
 results/methylation/*context*
 results/methylation/*.bedGraph.gz
-data/trimmed/
-*.fq.gz
-results/methylation/*context*
-results/methylation/*.bedGraph.gz
