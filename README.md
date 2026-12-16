@@ -83,7 +83,7 @@ positions) and tested for enrichment with GALLO (`scripts/06_qtl_overlap.R`, `sc
 | Milk yield | Milk | 862 | 552 | 1.6 | 4e-38 |
 | Milk fat percentage | Milk | 1,339 | 930 | 1.4 | 3e-41 |
 
-The strongest enrichment was for a female fertility trait (luteal activity), consistent with the idea
+The strongest hypergeometric enrichment was for luteal activity, but this did not survive the permutation test below;
 that maternal metabolic stress may affect regions relevant to daughters' later fertility.
 Caveats: QTLdb entries are not independent (many come from the same studies and regions), so
 P-values are optimistic and the results are exploratory; one trait (Anti-Mullerian hormone level)
@@ -97,10 +97,10 @@ Strict methylKit DMCs were compared with the authors' bsseq DMRs (`scripts/05_me
 | Strict DMCs inside a bsseq DMR | 206 of 3,746 (5.5 %) |
 | bsseq DMRs containing >= 1 strict DMC | 189 of 1,861 (10 %) |
 | Direction agreement | 100 % (206 pairs) |
-| Correlation of effect sizes | r = 0.96 |
+| Effect-size correlation within each direction | Spearman rho 0.16 and 0.10 (not significant) |
 
 The overlap is small because bsseq reports smoothed multi-CpG regions while methylKit tests single CpGs,
-but where both methods detect a change they agree completely on direction and closely on size, which
+but where both methods detect a change they agree completely on direction (though not on the size of the difference), which
 also confirms the direction inference above. The 105 genes supported by both methods include
 fatty-acid and energy metabolism genes (ETFDH, ACSM2B, SUCLA2, PFKFB3, FNIP1, STRADA), JAK-STAT
 cytokine signalling genes (JAK2, STAT3, OSMR, MPL) and calcium-signalling genes (ITPR2, STIM2, TRPC6)
