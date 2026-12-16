@@ -84,7 +84,7 @@ positions) and tested for enrichment with GALLO (`scripts/06_qtl_overlap.R`, `sc
 | Milk fat percentage | Milk | 1,339 | 930 | 1.4 | 3e-41 |
 
 The strongest hypergeometric enrichment was for luteal activity, but this did not survive the permutation test below;
-that maternal metabolic stress may affect regions relevant to daughters' later fertility.
+see the permutation test section below for the robust result.
 Caveats: QTLdb entries are not independent (many come from the same studies and regions), so
 P-values are optimistic and the results are exploratory; one trait (Anti-Mullerian hormone level)
 was excluded as a name-encoding artefact.
