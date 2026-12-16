@@ -1,0 +1,42 @@
+name: methyl
+channels:
+  - conda-forge
+dependencies:
+  - sra-tools
+  - samtools
+  - r-base
+  - trim-galore
+  - r-r.utils
+  - bioconductor-methylkit
+  - fastqc
+  - bioconductor-genomicranges
+  - bioconductor-rtracklayer
+  - bismark
+  - gh
+  - multiqc
+  - git
+  - r-data.table
+  - bowtie2
+  - r-ggplot2
+  - r-lattice
+  - r-dplyr
+  - r-foreach
+  - r-doparallel
+  - r-rcolorbrewer
+  - r-circlize
+  - r-remotes
+  - r-stringr
+  - r-ggrepel
+  - r-gridextra
+  - r-fs
+  - r-knitr
+  - r-sass
+  - r-rmarkdown
+  - r-bslib
+  - r-htmlwidgets
+  - r-webshot
+  - r-dt
+  - r-kableextra
+  - r-magick
+  - r-gprofiler2
+prefix: /home/dipti/miniforge3/envs/methyl
