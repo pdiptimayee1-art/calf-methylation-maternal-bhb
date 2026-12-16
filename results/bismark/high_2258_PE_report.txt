@@ -1,0 +1,42 @@
+Bismark report for: data/trimmed/SRR14695690_1_val_1.fq.gz and data/trimmed/SRR14695690_2_val_2.fq.gz (version: v3.6.0)
+Bismark was run with Bowtie 2 against the bisulfite genome of /home/dipti/calf-methylation-maternal-bhb/reference/bta19/ with the specified options: -q --score-min L,0,-0.2 --ignore-quals --no-mixed --no-discordant --dovetail --maxins 500
+Option '--directional' specified (default mode): alignments to complementary strands (CTOT, CTOB) were ignored (i.e. not performed)
+
+Final Alignment report
+======================
+Sequence pairs analysed in total:	1983649
+Number of paired-end alignments with a unique best hit:	51437
+Mapping efficiency:	2.6% 
+Sequence pairs with no alignments under any condition:	1898787
+Sequence pairs did not map uniquely:	33425
+Sequence pairs which were discarded because genomic sequence could not be extracted:	0
+
+Number of sequence pairs with unique best (first) alignment came from the bowtie output:
+CT/GA/CT:	25639	((converted) top strand)
+GA/CT/CT:	0	(complementary to (converted) top strand)
+GA/CT/GA:	0	(complementary to (converted) bottom strand)
+CT/GA/GA:	25798	((converted) bottom strand)
+
+Number of alignments to (merely theoretical) complementary strands being rejected in total:	0
+
+Final Cytosine Methylation Report
+=================================
+Total number of C's analysed:	3044676
+
+Total methylated C's in CpG context:	100329
+Total methylated C's in CHG context:	4815
+Total methylated C's in CHH context:	15204
+Total methylated C's in Unknown context:	41
+
+Total unmethylated C's in CpG context:	49068
+Total unmethylated C's in CHG context:	681819
+Total unmethylated C's in CHH context:	2193441
+Total unmethylated C's in Unknown context:	1653
+
+C methylated in CpG context:	67.2%
+C methylated in CHG context:	0.7%
+C methylated in CHH context:	0.7%
+C methylated in Unknown context (CN or CHN):	2.4%
+
+
+Bismark completed in 0d 0h 5m 41s

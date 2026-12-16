@@ -1,0 +1,7 @@
+
+Total number of alignments analysed in results/bismark/high_2258_pe.bam:	51437
+Total number duplicated alignments removed:	2007 (3.90%)
+Duplicated alignments were found at:	1930 different position(s)
+
+Total count of deduplicated leftover sequences: 49430 (96.10% of total)
+

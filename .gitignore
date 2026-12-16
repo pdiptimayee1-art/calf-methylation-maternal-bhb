@@ -3,3 +3,7 @@ data/processed/
 reference/
 *.fastq.gz
 *.bam
+data/trimmed/
+*.fq.gz
+results/methylation/*context*
+results/methylation/*.bedGraph.gz
