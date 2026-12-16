@@ -38,7 +38,7 @@ threshold and background.
 - Only 4 calves per group; single-CpG tests without strong overdispersion control inflate significance.
 - Analysis starts from published summary statistics, not raw reads; per-calf methylation was not available.
 - Blood is a mixture of cell types; cell-composition effects cannot be excluded.
-- Direction of `meth.diff` follows the authors' group coding.
+- Direction was inferred, not stated in the data files: the authors' bsseq DMR table (1,861 DMRs, as in the paper) shows most promoter DMRs higher in group 1 (129 vs 69), matching the paper's "promoter DMRs mostly hypermethylated" in calves of high-BHB dams; a DMR shared with the methylKit file (TEX10) has the opposite sign, so in methylKit meth.diff = low BHB minus high BHB (negative = higher in calves of high-BHB dams).
 - Associations only: no gene-expression validation.
 
 ## Next steps
