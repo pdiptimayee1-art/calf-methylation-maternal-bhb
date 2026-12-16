@@ -105,3 +105,10 @@ also confirms the direction inference above. The 105 genes supported by both met
 fatty-acid and energy metabolism genes (ETFDH, ACSM2B, SUCLA2, PFKFB3, FNIP1, STRADA), JAK-STAT
 cytokine signalling genes (JAK2, STAT3, OSMR, MPL) and calcium-signalling genes (ITPR2, STIM2, TRPC6)
 (`results/tables/DMC_in_bsseq_DMR.csv`).
+
+## QTL permutation test (supersedes the hypergeometric result above)
+Strict DMCs were compared with 1,000 random samples of 3,746 tested CpGs (`scripts/08_qtl_permutation.R`),
+counting DMCs with >= 1 QTL of each trait within 50 kb. 16 of 114 traits were significant (FDR < 0.05):
+milk yield and composition (1.2-2.1 fold), body size and conformation (stature, strength, rump width,
+body depth; 1.3-1.4 fold) and some health traits. Luteal activity, top in the hypergeometric test,
+was not significant: its enrichment was driven by redundant QTL records.
